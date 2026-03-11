@@ -1,0 +1,141 @@
+body{
+    background-color: red;
+}
+.padre{
+    background-color: red;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: "nombre nombre nombre"
+                         "caja1 caja2 caja3"
+                         "caja4 caja4 caja5"
+                         "caja4 caja4 caja6"
+                         "caja4 caja4 caja7"
+                         "caja8 caja9 asignatura"
+                         "caja8 caja10 asignatura"
+
+}
+.nombre{
+    background-color: yellow;
+    grid-area: nombre;
+}
+.caja2{
+    background-color: yellow;
+    grid-area: caja1;
+}
+.caja3{
+    background-color: yellow;
+    grid-area:caja2 ;
+}
+.caja4{
+    background-color: yellow;
+    grid-area: caja3;
+}
+.caja5{
+    background-color: yellow;
+    grid-area: caja4;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr ;
+    display: flex;
+    flex-direction: column;
+}
+.oreja1{
+    background-color: palevioletred;
+    border-radius: 1000px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 57px;
+    left: 500px;
+}
+.oreja2{
+    background-color: palevioletred;
+    border-radius: 1000px;
+    width:55px;
+    height: 55px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 7px;
+    left: 590px;
+}
+.cabeza{
+    background-color: gray;
+    border-radius: 1000px;
+    width: 80px;
+    height: 80px;
+    display: grid;
+    grid-template-columns:  1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    position: relative;
+    top: -15px;
+    left: 530px;
+}
+.ojo1{
+    background-color: tomato;
+    border-radius: 1000px;
+    width: 25px;
+    height: 25px;
+    position: relative;
+    top: 15px;
+    left: 4px;
+}
+.ojo2{
+    background-color: tomato;
+    border-radius: 1000px;
+    width: 25px;
+    height: 25px;
+    position: relative;
+    top: 15px;
+    right: 9px;
+}
+.boca{
+    background-color: tomato;
+    border-radius: 800px;
+    width: 50px;
+    height: 15px;
+    position: relative;
+    top: 13px;
+    left: 7px;
+}          
+.cuerpo{
+    background-color: gray;
+    border-radius: 1000px;
+    width: 150px;
+    height: 110px;
+    position: relative;
+    top: -20px;
+    left: 500px;
+}
+.caja6{
+    background-color: yellow;
+    grid-area: caja5;
+}
+.caja7{
+    background-color: yellow;
+    grid-area: caja6;
+}
+.caja8{
+    background-color: yellow;
+    grid-area: caja7;
+}
+.caja9{
+    background-color: yellow;
+    grid-area: caja8;
+}
+.caja10{
+    background-color: yellow;
+    grid-area: caja9;
+}
+.caja11{
+    background-color: yellow;
+    grid-area: caja10;
+}
+.asignatura{
+    background-color: yellow;
+    grid-area: asignatura;
+}
